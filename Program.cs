@@ -22,7 +22,7 @@ builder.Services.AddIdentity<NguoiDung, IdentityRole>()
     .AddDefaultTokenProviders();
 
 // Configure URLs - chỉ sử dụng HTTP port 5000
-builder.WebHost.UseUrls("http://0.0.0.0:5000");
+builder.WebHost.UseUrls("http://localhost:5000");
 
 // Add services to the container.
 // Use SQL Server for all environments
